@@ -3,6 +3,7 @@ name: Tests
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
@@ -13,14 +14,3 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest -v
-
-
-
-
-
-
-
-
-
-
-
